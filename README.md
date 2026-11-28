@@ -129,6 +129,7 @@
 | [3934-smallest-unique-subarray](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -264,6 +265,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -520,6 +522,7 @@
 | [1882-process-tasks-using-servers](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -628,6 +631,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
