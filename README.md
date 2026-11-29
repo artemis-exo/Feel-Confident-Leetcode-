@@ -511,6 +511,7 @@
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2076-process-restricted-friend-requests](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -538,6 +539,7 @@
 | [1319-number-of-operations-to-make-network-connected](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2076-process-restricted-friend-requests](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Prefix Sum
