@@ -76,6 +76,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1981-minimize-the-difference-between-target-and-chosen-elements/) | Medium |
 | [2029-stone-game-ix](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2029-stone-game-ix/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -386,6 +387,7 @@
 | [1872-stone-game-viii](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1872-stone-game-viii/) | Hard |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1981-minimize-the-difference-between-target-and-chosen-elements/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
@@ -496,6 +498,7 @@
 | [1463-cherry-pickup-ii](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1631-path-with-minimum-effort](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1981-minimize-the-difference-between-target-and-chosen-elements/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
