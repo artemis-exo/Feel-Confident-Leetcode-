@@ -2,7 +2,7 @@ class Solution {
     public int minLights(int[] lights) {
         int n = lights.length;
 
-        int[] diff = new int[n+1];
+        int[] diff = new int[n];
 
         // Apply range updates using the lights array
         for (int i = 0; i < n; i++) {
