@@ -676,6 +676,7 @@
 | [0678-valid-parenthesis-string](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0735-asteroid-collision](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/0735-asteroid-collision/) | Medium |
 | [0856-score-of-parentheses](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/0856-score-of-parentheses/) | Medium |
+| [0901-online-stock-span](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/0901-online-stock-span/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
@@ -730,6 +731,7 @@
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0901-online-stock-span](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/0901-online-stock-span/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [2487-remove-nodes-from-linked-list](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
@@ -801,6 +803,7 @@
 | [0303-range-sum-query-immutable](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0307-range-sum-query-mutable](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0449-serialize-and-deserialize-bst](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/0449-serialize-and-deserialize-bst/) | Medium |
+| [0901-online-stock-span](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/0901-online-stock-span/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Binary Search Tree
@@ -1092,6 +1095,7 @@
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0901-online-stock-span](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/0901-online-stock-span/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/artemis-exo/Feel-Confident-Leetcode-/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 ## Rolling Hash
 | Problem Name | Difficulty |
